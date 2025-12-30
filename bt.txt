@@ -1,0 +1,199 @@
+[Logi K250]# info
+Device C0:EA:46:22:6F:54 (random)
+	Name: Logi K250
+	Alias: Logi K250
+	Appearance: 0x03c1 (961)
+	Icon: input-keyboard
+	Paired: yes
+	Bonded: yes
+	Trusted: no
+	Blocked: no
+	Connected: yes
+	WakeAllowed: yes
+	LegacyPairing: no
+	UUID: Generic Access Profile    (00001800-0000-1000-8000-00805f9b34fb)
+	UUID: Generic Attribute Profile (00001801-0000-1000-8000-00805f9b34fb)
+	UUID: Device Information        (0000180a-0000-1000-8000-00805f9b34fb)
+	UUID: Battery Service           (0000180f-0000-1000-8000-00805f9b34fb)
+	UUID: Human Interface Device    (00001812-0000-1000-8000-00805f9b34fb)
+	UUID: Logitech International SA (0000fd72-0000-1000-8000-00805f9b34fb)
+	UUID: Vendor specific           (00010000-0000-1000-8000-011f2000046d)
+	Modalias: usb:v046DpB397d0007
+	ManufacturerData.Key: 0x0006 (6)
+	ManufacturerData.Value:
+  03 00 80                                         ...             
+	ServiceData.0000fd72-0000-1000-8000-00805f9b34fb:
+  10 02 01 97 b3 01 01 00                          ........        
+	Battery Percentage: 0x64 (100)
+
+[Logi K250]# list-attributes
+Primary Service (Handle 0x0000)
+	/org/bluez/hci0/dev_C0_EA_46_22_6F_54/service0055
+	00010000-0000-1000-8000-011f2000046d
+	Vendor specific
+Characteristic (Handle 0x0000)
+	/org/bluez/hci0/dev_C0_EA_46_22_6F_54/service0055/char0056
+	00010001-0000-1000-8000-011f2000046d
+	Vendor specific
+Descriptor (Handle 0x0000)
+	/org/bluez/hci0/dev_C0_EA_46_22_6F_54/service0055/char0056/desc0058
+	00002902-0000-1000-8000-00805f9b34fb
+	Client Characteristic Configuration
+Primary Service (Handle 0x0000)
+	/org/bluez/hci0/dev_C0_EA_46_22_6F_54/service0048
+	0000fd72-0000-1000-8000-00805f9b34fb
+	Logitech International SA
+Characteristic (Handle 0x0000)
+	/org/bluez/hci0/dev_C0_EA_46_22_6F_54/service0048/char0053
+	fd720006-0000-1000-8000-011f2000046d
+	Vendor specific
+Characteristic (Handle 0x0000)
+	/org/bluez/hci0/dev_C0_EA_46_22_6F_54/service0048/char0051
+	fd720005-0000-1000-8000-011f2000046d
+	Vendor specific
+Characteristic (Handle 0x0000)
+	/org/bluez/hci0/dev_C0_EA_46_22_6F_54/service0048/char004f
+	fd720004-0000-1000-8000-011f2000046d
+	Vendor specific
+Characteristic (Handle 0x0000)
+	/org/bluez/hci0/dev_C0_EA_46_22_6F_54/service0048/char004d
+	fd720003-0000-1000-8000-011f2000046d
+	Vendor specific
+Characteristic (Handle 0x0000)
+	/org/bluez/hci0/dev_C0_EA_46_22_6F_54/service0048/char004b
+	fd720002-0000-1000-8000-011f2000046d
+	Vendor specific
+Characteristic (Handle 0x0000)
+	/org/bluez/hci0/dev_C0_EA_46_22_6F_54/service0048/char0049
+	fd720001-0000-1000-8000-011f2000046d
+	Vendor specific
+Primary Service (Handle 0x0000)
+	/org/bluez/hci0/dev_C0_EA_46_22_6F_54/service0044
+	0000180f-0000-1000-8000-00805f9b34fb
+	Battery Service
+Characteristic (Handle 0x0000)
+	/org/bluez/hci0/dev_C0_EA_46_22_6F_54/service0044/char0045
+	00002a19-0000-1000-8000-00805f9b34fb
+	Battery Level
+Descriptor (Handle 0x0000)
+	/org/bluez/hci0/dev_C0_EA_46_22_6F_54/service0044/char0045/desc0047
+	00002902-0000-1000-8000-00805f9b34fb
+	Client Characteristic Configuration
+Primary Service (Handle 0x0000)
+	/org/bluez/hci0/dev_C0_EA_46_22_6F_54/service000c
+	0000180a-0000-1000-8000-00805f9b34fb
+	Device Information
+Characteristic (Handle 0x0000)
+	/org/bluez/hci0/dev_C0_EA_46_22_6F_54/service000c/char0017
+	00002a50-0000-1000-8000-00805f9b34fb
+	PnP ID
+Characteristic (Handle 0x0000)
+	/org/bluez/hci0/dev_C0_EA_46_22_6F_54/service000c/char0015
+	00002a28-0000-1000-8000-00805f9b34fb
+	Software Revision String
+Characteristic (Handle 0x0000)
+	/org/bluez/hci0/dev_C0_EA_46_22_6F_54/service000c/char0013
+	00002a26-0000-1000-8000-00805f9b34fb
+	Firmware Revision String
+Characteristic (Handle 0x0000)
+	/org/bluez/hci0/dev_C0_EA_46_22_6F_54/service000c/char0011
+	00002a25-0000-1000-8000-00805f9b34fb
+	Serial Number String
+Characteristic (Handle 0x0000)
+	/org/bluez/hci0/dev_C0_EA_46_22_6F_54/service000c/char000f
+	00002a24-0000-1000-8000-00805f9b34fb
+	Model Number String
+Characteristic (Handle 0x0000)
+	/org/bluez/hci0/dev_C0_EA_46_22_6F_54/service000c/char000d
+	00002a29-0000-1000-8000-00805f9b34fb
+	Manufacturer Name String
+Primary Service (Handle 0x0000)
+	/org/bluez/hci0/dev_C0_EA_46_22_6F_54/service0008
+	00001801-0000-1000-8000-00805f9b34fb
+	Generic Attribute Profile
+Characteristic (Handle 0x0000)
+	/org/bluez/hci0/dev_C0_EA_46_22_6F_54/service0008/char0009
+	00002a05-0000-1000-8000-00805f9b34fb
+	Service Changed
+Descriptor (Handle 0x0000)
+	/org/bluez/hci0/dev_C0_EA_46_22_6F_54/service0008/char0009/desc000b
+	00002902-0000-1000-8000-00805f9b34fb
+	Client Characteristic Configuration
+[Logi K250]# 
+
+# service 55 char 56
+[Logi K250:/service0055/char0056]# read
+Attempting to read /org/bluez/hci0/dev_C0_EA_46_22_6F_54/service0055/char0056
+[Logi K250:/service0055/char0056]# [CHG] Attribute /org/bluez/hci0/dev_C0_EA_46_22_6F_54/service0055/char0056 Value:
+[Logi K250:/service0055/char0056]#   00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+[Logi K250:/service0055/char0056]#   00 00                                            ..              
+[Logi K250:/service0055/char0056]#   00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+[Logi K250:/service0055/char0056]#   00 00                                            ..              
+[Logi K250:/service0055/char0056]#
+
+
+
+# PnP ID
+[Logi K250:/service000c/char0017]# read
+Attempting to read /org/bluez/hci0/dev_C0_EA_46_22_6F_54/service000c/char0017
+[Logi K250:/service000c/char0017]# [CHG] Attribute /org/bluez/hci0/dev_C0_EA_46_22_6F_54/service000c/char0017 Value:
+[Logi K250:/service000c/char0017]#   02 6d 04 97 b3 07 00                             .m.....         
+[Logi K250:/service000c/char0017]#   02 6d 04 97 b3 07 00                             .m.....         
+[Logi K250:/service000c/char0017]#
+
+# software revision string
+[Logi K250:/service000c/char0015]# read
+Attempting to read /org/bluez/hci0/dev_C0_EA_46_22_6F_54/service000c/char0015
+[Logi K250:/service000c/char0015]# [CHG] Attribute /org/bluez/hci0/dev_C0_EA_46_22_6F_54/service000c/char0015 Value:
+[Logi K250:/service000c/char0015]#   30 31 33 32 30                                   01320           
+[Logi K250:/service000c/char0015]#   30 31 33 32 30                                   01320           
+[Logi K250:/service000c/char0015]#
+
+# firmware revision string
+[Logi K250:/service000c/char0015]# read
+Attempting to read /org/bluez/hci0/dev_C0_EA_46_22_6F_54/service000c/char0015
+[Logi K250:/service000c/char0015]# [CHG] Attribute /org/bluez/hci0/dev_C0_EA_46_22_6F_54/service000c/char0015 Value:
+[Logi K250:/service000c/char0015]#   30 31 33 32 30                                   01320           
+[Logi K250:/service000c/char0015]#   30 31 33 32 30                                   01320           
+[Logi K250:/service000c/char0015]#
+
+# serial number string
+Logi K250:/service000c/char0011]# read
+Attempting to read /org/bluez/hci0/dev_C0_EA_46_22_6F_54/service000c/char0011
+[Logi K250:/service000c/char0011]# [CHG] Attribute /org/bluez/hci0/dev_C0_EA_46_22_6F_54/service000c/char0011 Value:
+[Logi K250:/service000c/char0011]#   37 38 42 34 30 32 34 37                          78B40247        
+[Logi K250:/service000c/char0011]#   37 38 42 34 30 32 34 37                          78B40247        
+[Logi K250:/service000c/char0011]#
+
+# model number string
+[Logi K250:/service000c/char000f]# read
+Attempting to read /org/bluez/hci0/dev_C0_EA_46_22_6F_54/service000c/char000f
+[Logi K250:/service000c/char000f]# [CHG] Attribute /org/bluez/hci0/dev_C0_EA_46_22_6F_54/service000c/char000f Value:
+[Logi K250:/service000c/char000f]#   4c 6f 67 69 20 4b 32 35 30                       Logi K250       
+[Logi K250:/service000c/char000f]#   4c 6f 67 69 20 4b 32 35 30                       Logi K250       
+[Logi K250:/service000c/char000f]#
+
+# manufacturer name string
+[Logi K250:/service000c/char000d]# read
+Attempting to read /org/bluez/hci0/dev_C0_EA_46_22_6F_54/service000c/char000d
+[Logi K250:/service000c/char000d]# [CHG] Attribute /org/bluez/hci0/dev_C0_EA_46_22_6F_54/service000c/char000d Value:
+[Logi K250:/service000c/char000d]#   4c 6f 67 69 74 65 63 68                          Logitech        
+[Logi K250:/service000c/char000d]#   4c 6f 67 69 74 65 63 68                          Logitech        
+[Logi K250:/service000c/char000d]#
+
+
+# battery level
+[Logi K250:/service0044/char0045]# read
+Attempting to read /org/bluez/hci0/dev_C0_EA_46_22_6F_54/service0044/char0045
+[Logi K250:/service0044/char0045]# [CHG] Attribute /org/bluez/hci0/dev_C0_EA_46_22_6F_54/service0044/char0045 Value:
+[Logi K250:/service0044/char0045]#   64                                               d               
+[Logi K250:/service0044/char0045]#   64                                               d               
+[Logi K250:/service0044/char0045]# select-attribute /org/bluez/hci0/dev_C0_EA_46_22_6F_54/service0044/char0045/desc0047
+[Logi K250:/service0044/char0045/desc0047]# read
+Attempting to read /org/bluez/hci0/dev_C0_EA_46_22_6F_54/service0044/char0045/desc0047
+[Logi K250:/service0044/char0045/desc0047]# [CHG] Attribute /org/bluez/hci0/dev_C0_EA_46_22_6F_54/service0044/char0045/desc0047 Value:
+[Logi K250:/service0044/char0045/desc0047]#   01 00                                            ..              
+[Logi K250:/service0044/char0045/desc0047]#   01 00                                            ..              
+[Logi K250:/service0044/char0045/desc0047]#
+
+
